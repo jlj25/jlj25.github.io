@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>焦黎杰 · 产品作品集</title>
+<meta name="description" content="南京大学焦黎杰的产品作品集。演出信息、AI 影像、教育服务、校园地图与编码智能体。">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#13223c;--blue:#154bea;--paper:#faf9f5;--line:#cfd3da;--muted:#50607a}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}
+main,nav,footer{width:min(1140px,90%);margin:auto}
+nav,footer,.row,.tabs,.top{display:flex;align-items:center;justify-content:space-between;gap:18px}
+nav{height:82px;border-bottom:1px solid var(--line)}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:var(--blue)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:750}
+.mark{width:34px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,white 7%,var(--blue) 8% 27%,white 28% 31%,var(--blue) 32% 48%,white 49% 52%,var(--blue) 53%)}
+nav .row{font-size:14px;gap:30px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;padding:52px 0 58px;gap:3%}
+small,.mono{font:600 12px/1.6 ui-monospace,Consolas,monospace;letter-spacing:.09em;color:var(--blue)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(28px,5.15vw,65px);letter-spacing:-.055em;line-height:1.17;margin:22px 0}
+em{font-style:normal;color:var(--blue)}
+.hero p{max-width:28em;color:var(--muted);font-size:17px}
+.cta{display:inline-flex;gap:30px;align-items:center;background:var(--blue);color:white;padding:11px 23px;border-radius:40px;margin-top:26px;font-weight:600}
+.cta:hover{background:var(--ink);color:white}
+.art{width:100%;display:block}
+#work{scroll-margin:16px}
+.top{border-top:2px solid;padding:20px 0}
+h2{font-size:30px;letter-spacing:-.04em}
+.tabs{gap:0;border-bottom:1px solid var(--line);justify-content:flex-start;flex-wrap:wrap}
+.tabs a{padding:11px 20px;font-weight:650;font-size:15px;border-bottom:3px solid transparent}
+.tabs a[aria-current]{color:white;background:var(--blue)}
+article{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:42px 0 56px;border-bottom:1px solid var(--line);scroll-margin:18px}
+article[hidden]{display:none}
+h3{font-size:clamp(25px,2.25vw,34px);line-height:1.38;margin:14px 0 18px}
+article p{color:var(--muted);margin-bottom:14px}
+article strong{color:var(--ink)}
+details{border-top:1px solid var(--line);padding:13px 0}
+summary{font-weight:650;cursor:pointer}
+details p{margin:10px 0 0;font-size:15px}
+figure{margin:0;background:#e8eefc;align-self:start;padding:clamp(20px,3.4vw,48px);border-radius:4px;background-image:radial-gradient(#c6d4f2 1px,transparent 1px);background-size:15px 15px}
+.panel{background:white;padding:24px;border-radius:14px;box-shadow:0 10px 26px #20357212}
+.panel .row{gap:8px;flex-wrap:wrap}
+.panel p,figcaption{font-size:14px;margin:12px 0 0}
+figcaption{text-align:center;color:#43516c}
+.bar{height:12px;border-radius:6px;background:#edf0f6;overflow:hidden;margin:7px 0 18px}
+.bar i{display:block;height:100%;background:var(--blue)}
+button{background:#edf1fa;color:var(--ink);padding:8px 14px;border:0;border-radius:8px;cursor:pointer;font-weight:600;line-height:1.6;font-family:inherit;font-size:14px}
+button[aria-pressed=true],button:hover{background:var(--blue);color:white}
+.controls{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 12px}
+output{display:block;border-top:1px dashed #bcc7db;padding-top:16px;font-size:15px;min-height:96px;white-space:pre-line}
+footer{padding:32px 0 46px;font-size:14px}
+:focus-visible{outline:3px solid #d95118;outline-offset:4px}
+@media(max-width:800px){.hero,article{grid-template-columns:1fr;gap:26px}h1{font-size:clamp(30px,9vw,54px)}.hero{padding:38px 0 22px}.art{max-width:440px;margin:auto}.tabs a{width:33.333%;padding:9px 1px;text-align:center;font-size:14px}.top{padding:15px 0}nav .row{gap:13px}nav{height:64px}.hero p{font-size:16px}article{padding:28px 0}.panel{padding:18px}h2{font-size:24px}}
+@media(max-width:480px){nav .row a:first-child{display:none}.hero{gap:12px}.art{width:86%}.brand{gap:7px}.top small{font-size:10px}}
+@media print{article[hidden],article{display:block;break-before:page}nav,.tabs,.cta,footer,button{display:none}figure{margin-top:16px}details>p{display:block}}
+</style>
+</head>
+<body id="top">
+<nav aria-label="站点导航"><a class="brand" href="/"><span class="mark"></span>焦黎杰</a><div class="row"><a href="#work">产品作品集</a><a href="/">个人主页</a><a href="https://github.com/jlj25">GitHub ↗</a></div></nav>
+<main>
+<header class="hero">
+<div><small>LIJIE JIAO　 /　 PRODUCT PORTFOLIO</small>
+<h1>你好，我是焦黎杰。<br><em>我从现场找灵感。</em></h1>
+<p>我在南京大学读智能软件与工程，喜欢看现场，也写代码。从异地看演出的交通攻略，到用 AI 整理照片，我习惯先弄清用户在哪一步犯难，再把想法做成可以试用的交互。</p>
+<a class="cta" href="#showgo">查看项目 <span>↓</span></a></div>
+<svg class="art" viewBox="0 0 540 414" role="img" aria-label="一张蓝色现场演出票叠在黑胶唱片上">
+<defs><pattern id="bars" width="17" height="60" patternUnits="userSpaceOnUse"><path d="M1 0V60M5 0V60M14 0V60" stroke="white" stroke-width="2"/><path d="M9 0V60" stroke="white" stroke-width="4"/></pattern>
+<radialGradient id="disc"><stop stop-color="#15203c"/><stop offset=".68" stop-color="#0c162c"/><stop offset="1" stop-color="#233453"/></radialGradient>
+<path id="arc" d="M184 193a158 158 0 1 1 316 0"/></defs>
+<circle cx="342" cy="193" r="180" fill="url(#disc)"/>
+<g stroke="#566581" fill="none" stroke-width=".8" opacity=".75">
+<circle cx="342" cy="193" r="75"/><circle cx="342" cy="193" r="78.6"/><circle cx="342" cy="193" r="82.2"/><circle cx="342" cy="193" r="85.8"/><circle cx="342" cy="193" r="89.4"/><circle cx="342" cy="193" r="93"/><circle cx="342" cy="193" r="96.6"/><circle cx="342" cy="193" r="100.2"/><circle cx="342" cy="193" r="103.8"/><circle cx="342" cy="193" r="107.4"/><circle cx="342" cy="193" r="111"/><circle cx="342" cy="193" r="114.6"/><circle cx="342" cy="193" r="118.2"/><circle cx="342" cy="193" r="121.80000000000001"/><circle cx="342" cy="193" r="125.4"/><circle cx="342" cy="193" r="129"/><circle cx="342" cy="193" r="132.6"/><circle cx="342" cy="193" r="136.2"/><circle cx="342" cy="193" r="139.8"/><circle cx="342" cy="193" r="143.4"/><circle cx="342" cy="193" r="147"/><circle cx="342" cy="193" r="150.60000000000002"/><circle cx="342" cy="193" r="154.2"/><circle cx="342" cy="193" r="157.8"/><circle cx="342" cy="193" r="161.4"/><circle cx="342" cy="193" r="165"/><circle cx="342" cy="193" r="168.60000000000002"/><circle cx="342" cy="193" r="172.2"/>
+</g>
+<path d="M342 193L260 36Q291 17 339 15ZM342 193L430 346Q397 366 350 370Z" fill="#fff" opacity=".11"/>
+<circle cx="342" cy="193" r="69" fill="#ff7949"/><circle cx="342" cy="193" r="58" fill="none" stroke="#18213c"/>
+<circle cx="342" cy="193" r="8" fill="#faf9f5"/>
+<text font-family="monospace" font-size="12" fill="white" letter-spacing="4"><textPath href="#arc" startOffset="27%">SIDE A　 /　 33⅓ RPM</textPath></text>
+<g transform="translate(20 198) rotate(-10 198 95)">
+<path fill="#154bea" d="M0 0H406V80a15 15 0 0 0 0 30V190H0V110a15 15 0 0 0 0-30Z"/>
+<path stroke="white" stroke-dasharray="5 5" d="M302 0V190"/>
+<g fill="white" font-family="Arial,sans-serif" font-weight="bold"><text x="24" y="34" font-size="13" letter-spacing="2">LIVE PASS　 /　 2026</text>
+<text x="19" y="108" font-size="66" letter-spacing="-4">ShowGo</text>
+<path d="M24 130H276" stroke="white"/><text x="24" y="166" font-size="17">苏州　 ·　 现场入场券</text>
+<g transform="translate(323 169) rotate(-90)"><rect width="148" height="41" fill="url(#bars)"/><text y="61" font-size="12" letter-spacing="3">NJU — JLJ 025</text></g></g></g>
+<path fill="#ff7949" d="M100 28l6 35 30-19-21 29 36 6-36 6 21 30-30-20-6 36-6-36-30 20 20-30-35-6 35-6-20-29 30 19z"/>
+</svg></header>
+<section id="work"><div class="top"><h2>项目选集</h2><small>2025 — 2026　 /　 06 CASES</small></div>
+<div class="tabs" aria-label="选择案例"><a href="#showgo">ShowGo</a><a href="#golive">循声 GoLive</a><a href="#photos">时光有页</a><a href="#study">优仕通</a><a href="#lost">南小找</a><a href="#agent">Coding Agent</a></div>
+<article id="showgo" aria-label="ShowGo">
+<div><small>01　 /　 2026 春 · 需求负责人 / 开发成员</small>
+<h3>异地看演出，散场后怎么回去？</h3>
+<p>我分析了 20 份学生问卷，其中 16 人关注异地交通，15 人关注场馆周边住宿。这让我把交通和住宿放在场馆攻略的优先位置。</p><p><strong>我的工作　</strong>我把演出时间和地点放在演出资料里，把出行经验放在场馆攻略里。观众自己的体验则通过帖子补充。我编写了用户故事和验收标准，也参与了攻略数据接入、发帖、点赞与审核联调。</p>
+<details><summary>怎样验收一条观演帖子？</summary><p>我把提交、审核通过和驳回分开检查。提交后核对审核状态，通过后检查列表和点赞，驳回后确认内容没有出现在公开列表。</p></details>
+<details><summary>样本能说明什么？</summary><p>这 20 份问卷来自学生，只能帮我判断这批用户关心什么。下一步我想请首次跨城观演的乐迷用攻略规划一次返程，观察他们还需要去哪里补充信息。</p></details></div>
+<figure><div class="panel"><div class="row"><strong>学生问卷 · 20 份有效样本</strong><small>01 / 06</small></div>
+<p>关注异地交通　<strong>16 / 20</strong></p><div class="bar"><i style="width:80%"></i></div><p>关注周边住宿　<strong>15 / 20</strong></p><div class="bar"><i style="width:75%;background:#ff7949"></i></div>
+<div class="controls"><button type="button" data-copy="散场返程\n优先展示附近车站、步行路线和末班车时间，提醒用户出发前核对当日运营安排。" aria-pressed="true">交通</button><button type="button" data-copy="留宿一晚\n从步行距离和夜间交通两个角度介绍住宿区域，让乐迷比较散场后的回程成本。" aria-pressed="false">住宿</button></div>
+<output aria-live="polite">散场返程
+优先展示附近车站、步行路线和末班车时间，提醒用户出发前核对当日运营安排。</output></div><figcaption>上方为问卷结果，下方为攻略内容示例</figcaption></figure>
+</article>
+<article id="golive" aria-label="循声 GoLive">
+<div><small>02　 /　 2026 秋 · 商业模式课程 / 产品方案</small>
+<h3>喜欢的乐队来苏州，怎样才能早点知道？</h3>
+<p>我沿着秀动的找演出、关注和购票流程做竞品分析。对于持续追演的乐迷，每次打开不同平台重复搜索，依然可能错过临时换场的通知。</p><p><strong>我的工作　</strong>我提出把艺人和城市组合成订阅条件。匹配到场次后提供官方购票入口，场地或时间变化时再提醒。演出方可以为额外曝光付费，已订阅的变更通知应保持免费。</p>
+<details><summary>怎样控制打扰？</summary><p>同一场演出在多个来源出现时，先按艺人、日期和场馆核对。普通宣传只在列表展示，变更通知写清原安排、新安排和来源。</p></details>
+<details><summary>如何判断订阅值得保留？</summary><p>我会同时观察提醒后的详情查看率和取消订阅率，再访谈关闭提醒的用户，区分推送太频繁和内容不匹配。</p></details></div>
+<figure><div class="panel"><div class="row"><strong>演出订阅 · 苏州</strong><small>02 / 06</small></div>
+
+<div class="controls"><button type="button" data-copy="已关注「湖边电台」和苏州。\n新场次符合两个条件时提醒我。" aria-pressed="true">关注</button><button type="button" data-copy="湖边电台 · 苏州站\n周五 12:00 开票。进入演出详情，查看官方售票渠道。" aria-pressed="false">开票</button><button type="button" data-copy="场馆有变，时间不变。\n原场地「河畔」改为「南岸」，请重新规划路线。" aria-pressed="false">换场</button></div>
+<output aria-live="polite">已关注「湖边电台」和苏州。
+新场次符合两个条件时提醒我。</output></div><figcaption>课程方案演示 · 艺人与场次均为虚构</figcaption></figure>
+</article>
+<article id="photos" aria-label="时光有页">
+<div><small>03　 /　 2026.12 · 软创赛 / 选题与调研</small>
+<h3>照片存了一年，还记得那天发生了什么吗？</h3>
+<p>我整理了小红书、微信里的相册使用反馈，比较了照片检索、年度总结和影像创作工具。对想回顾某一天的人，按事件把零散照片放在一起，比逐张翻找更直接。</p><p><strong>我的工作　</strong>我在团队讨论稿里设计了从导入照片、归纳事件到生成个人日历和年度回顾的流程。这里演示一个关键选择，允许用户在生成回顾前修改 AI 的分组。</p>
+<details><summary>模型把两件事认成一件怎么办？</summary><p>同一天的排练和正式演出可能在同一地点。建议先让用户看到事件的时间范围和代表照片，再提供拆分、改名和移除入口。</p></details>
+<details><summary>最先验证哪一步？</summary><p>让用户用自己选出的少量照片整理一天的经历，观察他们改了几处分组、为什么修改，以及是否愿意保存生成的日历页。</p></details></div>
+<figure><div class="panel"><div class="row"><strong>12 月 12 日 · 回忆日历</strong><small>03 / 06</small></div>
+
+<div class="controls"><button type="button" data-copy="14:00 — 22:00　音乐现场\n根据时间与画面相似度，将 18 张照片暂时归入同一事件。" aria-pressed="true">自动归纳</button><button type="button" data-copy="14:00　乐队排练　·　6 张\n19:30　冬日演出　·　12 张" aria-pressed="false">拆分事件</button><button type="button" data-copy="12 / 12　星期六\n下午和朋友排练，晚上在台下听完了整场演出。" aria-pressed="false">生成日历</button></div>
+<output aria-live="polite">14:00 — 22:00　音乐现场
+根据时间与画面相似度，将 18 张照片暂时归入同一事件。</output></div><figcaption>交互概念演示 · 使用预设内容，未调用模型</figcaption></figure>
+</article>
+<article id="study" aria-label="优仕通">
+<div><small>04　 /　 2025.08 起 · 客户项目 / 前端负责人</small>
+<h3>学员想找近的自习室，列表该怎么排？</h3>
+<p>预约前，学员要先判断哪家门店方便到达。如果列表只按固定顺序展示，每次都要逐一比较地址。</p><p><strong>我的工作　</strong>我把定位结果用于自习室列表排序，参与预约与微信支付联调。作为前端负责人，我还负责后台课程视频分片上传，并和后端核对课程数据与文件接口。</p>
+<details><summary>用户不愿分享位置怎么办？</summary><p>我会保留基础列表和完整地址，让用户仍然能选择门店。只有拿到有效定位后才显示距离，避免把未知距离误写成零。</p></details>
+<details><summary>后台与学员端如何联调？</summary><p>从后台选课、上传视频开始，检查分片提交和课程关联，再到学员端核对课程信息和播放入口。这样能定位是文件上传还是课程关联出了问题。</p></details></div>
+<figure><div class="panel"><div class="row"><strong>自习室 · 选择门店</strong><small>04 / 06</small></div>
+
+<div class="controls"><button type="button" data-copy="湖东店　　星湖街\n南门店　　人民路\n园区店　　苏州大道" aria-pressed="true">默认顺序</button><button type="button" data-copy="园区店　　0.6 km\n湖东店　　1.4 km\n南门店　　8.2 km" aria-pressed="false">距离优先</button></div>
+<output aria-live="polite">湖东店　　星湖街
+南门店　　人民路
+园区店　　苏州大道</output></div><figcaption>模拟门店数据 · 不读取访客位置</figcaption></figure>
+</article>
+<article id="lost" aria-label="南小找">
+<div><small>05　 /　 2025.06 · 南京大学 EL 程序设计大赛 / 交互组</small>
+<h3>忘了物品的名字，还记得走过的路。</h3>
+<p>失主可能搜“耳机盒”，拾主写的却是“白色小盒子”。当两个人用词不同时，丢失地点能提供另一条查找路径。</p><p><strong>我的工作　</strong>我负责前端界面与交互设计，用 Leaflet 实现地图标记和位置提示。失主可以从地点进入帖子，再留言核对细节。</p>
+<details><summary>哪些信息应该留给双方核对？</summary><p>公开帖子描述大致位置和物品类别，保留刻字、内部物品等独有特征，在认领时再核对。这是我对后续版本的建议。</p></details>
+<details><summary>如何验证地图入口？</summary><p>让参与者分别用关键词和地点找同一件物品，比较找到候选帖子所需时间，并记录地图标记重叠造成的误选。</p></details></div>
+<figure><div class="panel"><div class="row"><strong>校园线索 · 选择地点</strong><small>05 / 06</small></div>
+
+<div class="controls"><button type="button" data-copy="图书馆东侧 · 16:30\n捡到一个白色小盒子。查看帖子并向拾主描述盒内物品。" aria-pressed="true">图书馆</button><button type="button" data-copy="食堂入口 · 12:20\n长椅上有一把深蓝色雨伞。可留言核对伞柄上的图案。" aria-pressed="false">食堂</button></div>
+<output aria-live="polite">图书馆东侧 · 16:30
+捡到一个白色小盒子。查看帖子并向拾主描述盒内物品。</output></div><figcaption>地点查找演示 · 使用虚构失物信息</figcaption></figure>
+</article>
+<article id="agent" aria-label="Coding Agent">
+<div><small>06　 /　 2026 夏 · AI4SE 暑校 / 开发</small>
+<h3>什么时候应该让智能体停下来？</h3>
+<p>编码智能体可以连续调用工具。如果每一步都要求确认，用户很难专注。如果完全自动执行，又可能修改用户没有授权的文件。</p><p><strong>我的工作　</strong>我将工具请求拆成允许、等待审批和直接拦截三种情况。系统先校验路径和风险，再通过 WebSocket 发送审批请求。高风险动作只有得到明确批准才能继续。</p>
+<details><summary>怎么确认拒绝真的生效？</summary><p>我用 MockLLM 固定模型回复，重复测试普通读取、越界访问与审批分支。检查等待期间工具是否暂停，拒绝后是否仍有执行动作。</p></details>
+<details><summary>交互上还可以改进什么？</summary><p>在审批时把影响范围、拟修改的文件和操作原因放在一起，帮助用户在批准前看懂后果。</p></details></div>
+<figure><div class="panel"><div class="row"><strong>审批模拟 · 项目内批量修改</strong><small>06 / 06</small></div>
+
+<div class="controls"><button type="button" data-copy="等待用户确认\n工具已暂停，尚未改动文件。" aria-pressed="true">待审批</button><button type="button" data-copy="已批准\n本次操作可以继续，完成后返回执行结果。" aria-pressed="false">批准</button><button type="button" data-copy="已拒绝\n终止本次工具调用，保留原文件。" aria-pressed="false">拒绝</button><button type="button" data-copy="已拦截\n目标超出项目范围，不提供批准入口。" aria-pressed="false">越界请求</button></div>
+<output aria-live="polite">等待用户确认
+工具已暂停，尚未改动文件。</output></div><figcaption>交互模拟 · 不会执行实际操作</figcaption></figure>
+</article>
+</section></main>
+<footer><span>焦黎杰　·　南京大学</span><a href="#top">回到顶部 ↑</a></footer>
+<script>
+const cases = [...document.querySelectorAll('article')];
+const links = [...document.querySelectorAll('.tabs a')];
+function showCase(scroll) {
+  const current = cases.find(item => '#' + item.id === location.hash);
+  if (current || !cases.some(item => !item.hidden && item.dataset.active)) {
+    const selected = current || cases[0];
+    cases.forEach((item,i) => {
+      item.hidden = item !== selected;
+      item.dataset.active = item.hidden ? '' : 'true';
+      if(item.hidden) links[i].removeAttribute('aria-current');
+      else links[i].setAttribute('aria-current','true');
+    });
+  }
+  if(scroll && current) document.getElementById('work').scrollIntoView();
+}
+window.addEventListener('hashchange',()=>showCase(true));
+showCase(true);
+links.forEach(link=>link.addEventListener('click',e=>{
+  if(link.hash===location.hash){e.preventDefault();showCase(true)}
+}));
+document.querySelectorAll('.panel').forEach(panel=>{
+  const buttons = panel.querySelectorAll('button');
+  buttons.forEach(btn=>btn.addEventListener('click',()=>{
+    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+    panel.querySelector('output').textContent=btn.dataset.copy.replaceAll('\\n','\n');
+  }));
+});
+</script></body></html>

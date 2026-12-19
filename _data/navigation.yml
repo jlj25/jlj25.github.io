@@ -8,6 +8,9 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
+  - title: "产品作品集"
+    url: /product/
+
   - title: "Publications"
     url: /publications/
 
